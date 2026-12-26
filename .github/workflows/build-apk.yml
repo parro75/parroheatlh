@@ -29,3 +29,5 @@ jobs:
         with:
           name: santesync-debug-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
+          # 7 jours suffisent pour un APK de debug ; les 90 jours par défaut saturaient le quota de stockage du compte.
+          retention-days: 7
